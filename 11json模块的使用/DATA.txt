@@ -1,0 +1,4 @@
+[
+    {"uid": "1", "name": "张三", "math_score": "85", "chinese_score": "90", "english_score": "88"},
+    {"uid": "2", "name": "李四", "math_score": "78", "chinese_score": "82", "english_score": "80"}
+]
